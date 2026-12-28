@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EDM & Movement Imagery — Christopher Elias Winther</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital@1&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --accent:#9b6fe0;   /* lavender, used for highlights */
+    --soft:#efe6fb;     /* pale lavender */
+    --ink:#111;
+    --line:#dcdcdc;
+    --max:960px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:#fff;color:var(--ink);font:500 19px/1.55 Jost,"Futura","Century Gothic",sans-serif}
+  a{color:var(--ink);text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:3px}
+  a:hover{color:var(--accent)}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 32px}
+
+  /* sticky comma navigation */
+  .topnav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(6px);border-bottom:1px solid transparent;transition:border-color .2s}
+  .topnav.scrolled{border-bottom-color:var(--line)}
+  .topnav .wrap{padding-top:18px;padding-bottom:18px;font:600 19px/1.4 Jost,"Futura",sans-serif;overflow-x:auto;white-space:nowrap}
+  .topnav a{text-decoration:none;color:var(--ink)}
+  .topnav a.on,.topnav a:hover{color:var(--accent)}
+
+  /* header */
+  header{padding:80px 0 20px}
+  .wordmark{font:700 clamp(46px,8vw,104px)/.94 Jost,"Futura","Century Gothic",sans-serif;letter-spacing:-.02em;margin:0;text-transform:uppercase}
+  .wordmark em{font-style:normal;color:var(--accent)}
+  .outcome{font:600 clamp(21px,2.2vw,28px)/1.3 Jost,"Futura",sans-serif;max-width:30em;margin:36px 0 18px}
+  .meta{color:#555;margin:0 0 22px}
+  .links a{margin-right:26px;font-weight:600;text-decoration:none;border-bottom:2px solid var(--accent);padding-bottom:2px}
+
+  /* sections */
+  section{padding-top:110px;scroll-margin-top:60px}
+  .label{font:600 20px/1 Jost,"Futura",sans-serif;margin:0 0 28px;color:var(--accent)}
+  h2{font:700 clamp(38px,5vw,68px)/1.02 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:-.02em;margin:0 0 18px}
+  h3{font:600 22px/1.3 Jost,"Futura",sans-serif;margin:36px 0 8px}
+  .lede{font:600 clamp(21px,2vw,27px)/1.3 Jost,"Futura",sans-serif;max-width:30em;margin:0 0 22px}
+  p{max-width:38em;margin:0 0 18px}
+  ul.todo{padding-left:1.1em;margin:6px 0 24px;max-width:38em;font-weight:400}
+  ul.todo li{margin-bottom:6px}
+  ul.todo li::marker{color:var(--accent)}
+
+  /* media slots: swap for <img>, <audio>, <video> when ready */
+  .media{display:grid;gap:26px;margin:28px 0 10px}
+  .media.two{grid-template-columns:1fr 1fr}
+  .slot{background:#000;color:#fff;aspect-ratio:16/9;display:flex;align-items:flex-end;padding:18px 20px;font:600 15px/1.3 Jost,"Futura",sans-serif}
+  .slot.grey{background:#eee;color:#555}
+  .slot.audio{aspect-ratio:auto;min-height:100px;background:var(--soft);color:var(--ink)}
+  img{max-width:100%;display:block}
+  figure{margin:0}
+  figcaption{font:italic 400 18px/1.4 "EB Garamond",Georgia,serif;margin-top:10px;color:#444}
+
+  footer{margin:140px 0 60px;font:600 19px/1.4 Jost,"Futura",sans-serif}
+
+  @media (max-width:700px){
+    body{font-size:17px}
+    .wrap{padding:0 22px}
+    header{padding-top:50px}
+    .topnav .wrap{padding-top:14px;padding-bottom:14px;font-size:17px}
+    .media.two{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+
+<nav class="topnav" aria-label="Sections"><div class="wrap">
+  <a href="#overview" class="on">Overview,</a> <a href="#built">What I built,</a> <a href="#method">Method,</a> <a href="#results">Results,</a> <a href="#materials">Materials,</a> <a href="#limitations">Limitations,</a> <a href="#references">References</a>
+</div></nav>
+
+<div class="wrap">
+
+  <header>
+    <h1 class="wordmark">EDM <em>&amp;</em><br>Movement<br>Imagery</h1>
+    <p class="outcome">One sentence on the outcome: what you found about the movement imagery people perceive in EDM. Write it last.</p>
+    <p class="meta">Christopher Elias Winther · Sound and Music Cognition and Perception, Aalborg University · Supervisor: Sofia Dahl</p>
+    <p class="links"><a href="#materials">Survey →</a><a href="https://github.com/christowinther/Miniproject-Sound-perception-Cognition-">Source →</a></p>
+  </header>
+
+  <!-- OVERVIEW -->
+  <section id="overview">
+    <div class="label">01</div>
+    <h2>Overview</h2>
+    <p class="lede">What problem does the project address?</p>
+    <ul class="todo">
+      <li>EDM is made in DAWs, so no physical movement creates the sounds, yet the music is made to make people move</li>
+      <li>Research has focused on rhythm and groove; how sound shaping and timbre evoke movement is less studied</li>
+      <li>Words like "bouncy", "punchy" or "sliding" are about movement, but it is unclear what they mean to others</li>
+      <li>Research question: what movement imagery do people perceive in EDM, and how does it connect to what happens in the music?</li>
+    </ul>
+    <div class="media">
+      <div class="slot">Hero image: e.g. a spectrogram of a described moment, or a collage of participants' words</div>
+    </div>
+  </section>
+
+  <!-- WHAT I BUILT -->
+  <section id="built">
+    <div class="label">02</div>
+    <h2>What I built</h2>
+    <p class="lede">An online survey that collects experiences together with the exact moment in the music.</p>
+    <ul class="todo">
+      <li>Structure: consent, Part 1 open experience questions, Part 2 Gold-MSI, Part 3 VMIQ-2</li>
+      <li>Design choices: open questions first, track and timestamp right after, sound examples that do not suggest movement</li>
+      <li>Built in SurveyXact; anonymous, 18+, GDPR</li>
+    </ul>
+    <div class="media two">
+      <figure><div class="slot grey">Screenshot: Part 1 in SurveyXact</div><figcaption>The open experience questions.</figcaption></figure>
+      <figure><div class="slot grey">Screenshot: VMIQ-2 grid</div><figcaption>The movement imagery questionnaire.</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- METHOD -->
+  <section id="method">
+    <div class="label">03</div>
+    <h2>Method</h2>
+    <p class="lede">How the survey was tested, run and analysed.</p>
+    <h3>Pilot test</h3>
+    <ul class="todo">
+      <li>Number of pilot participants, completion time, what was changed afterwards</li>
+    </ul>
+    <h3>Data collection</h3>
+    <ul class="todo">
+      <li>Where the survey was shared, for how long, number of responses and exclusions</li>
+    </ul>
+    <h3>Analysis</h3>
+    <ul class="todo">
+      <li>Coding the open answers: type of movement, body part, words used</li>
+      <li>Listening at each timestamp: section of the track and what the sounds do</li>
+      <li>Sound features around each moment, e.g. loudness, brightness, spectral change</li>
+      <li>Scoring Gold-MSI and VMIQ-2</li>
+    </ul>
+    <div class="media">
+      <figure><div class="slot">Spectrogram of one described moment, with the moment marked</div>
+      <figcaption>Example of the music analysis.</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- RESULTS -->
+  <section id="results">
+    <div class="label">04</div>
+    <h2>Results</h2>
+    <p class="lede">What people imagined, and which sounds it went with.</p>
+    <ul class="todo">
+      <li>Overview figure: how often each kind of movement imagery was reported</li>
+      <li>Two or three example moments, each with a quote, an audio clip and a spectrogram</li>
+      <li>Questionnaire scores and any patterns</li>
+    </ul>
+    <div class="media">
+      <div class="slot grey">Figure: movement imagery categories</div>
+      <div class="slot audio">Audio: example 1 (10–20 s excerpt) + participant quote</div>
+      <div class="slot audio">Audio: example 2 (10–20 s excerpt) + participant quote</div>
+    </div>
+    <!-- Example of real media when ready:
+    <figure>
+      <img src="assets/images/example1-spectrogram.png" alt="Spectrogram of example 1 showing a rising filter sweep">
+      <audio controls preload="none" src="assets/audio/example1.mp3"></audio>
+      <figcaption>Example 1: Artist – Title, 2:15–2:30.</figcaption>
+    </figure>
+    -->
+  </section>
+
+  <!-- MATERIALS (the template's "Reproduction") -->
+  <section id="materials">
+    <div class="label">05</div>
+    <h2>Materials</h2>
+    <p class="lede">What someone needs to repeat the study.</p>
+    <ul class="todo">
+      <li>The full survey as a PDF</li>
+      <li>The coding scheme used for the open answers</li>
+      <li>Any analysis scripts, e.g. for spectrograms and sound features</li>
+    </ul>
+  </section>
+
+  <!-- LIMITATIONS -->
+  <section id="limitations">
+    <div class="label">06</div>
+    <h2>Limitations</h2>
+    <p class="lede">What limits the results, and what comes next.</p>
+    <ul class="todo">
+      <li>Experiences are recalled afterwards, the sample is self-selected, timestamps are approximate</li>
+      <li>Next step: hypotheses for a listening experiment that manipulates single sound features</li>
+    </ul>
+  </section>
+
+  <!-- REFERENCES -->
+  <section id="references">
+    <div class="label">07</div>
+    <h2>References</h2>
+    <p class="lede">To be added.</p>
+  </section>
+
+  <footer>Christopher Elias Winther, <a href="mailto:cwinth26@student.aau.dk">cwinth26@student.aau.dk</a></footer>
+</div>
+
+<script>
+  // current section turns lavender in the top navigation; thin line appears after scrolling
+  var nav=document.querySelector('.topnav');
+  var links=[].slice.call(nav.querySelectorAll('a'));
+  addEventListener('scroll',function(){nav.classList.toggle('scrolled',scrollY>10)},{passive:true});
+  var obs=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting) links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+en.target.id)});
+    });
+  },{rootMargin:'-35% 0px -60% 0px'});
+  document.querySelectorAll('section').forEach(function(s){obs.observe(s)});
+</script>
+</body>
+</html>
